@@ -1,0 +1,4 @@
+/primary-backend/node_modules
+/primary-backend/dist
+/worker/node_modules
+/worker/dist
